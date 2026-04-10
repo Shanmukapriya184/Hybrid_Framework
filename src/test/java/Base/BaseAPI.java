@@ -1,4 +1,4 @@
-package APIPages;
+package Base;
 
 import io.restassured.builder.RequestSpecBuilder;
 import io.restassured.builder.ResponseSpecBuilder;
@@ -7,7 +7,6 @@ import io.restassured.specification.ResponseSpecification;
 import org.testng.IRetryAnalyzer;
 import org.testng.ITestResult;
 import org.testng.annotations.AfterMethod;
-import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeMethod;
 
 public class BaseAPI implements IRetryAnalyzer {

@@ -1,6 +1,6 @@
 package APITests;
 
-import APIPages.BaseAPI;
+import Base.BaseAPI;
 import POJO_Classes.Create_Booking.Booking;
 import POJO_Classes.Create_Booking.BookingDates;
 import io.restassured.response.Response;

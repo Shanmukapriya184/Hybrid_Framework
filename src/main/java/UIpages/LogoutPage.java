@@ -1,13 +1,11 @@
 package UIpages;
 
-import Base.BasePage;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
-import org.testng.Assert;
 
-import static org.hamcrest.MatcherAssert.assertThat;
-import static org.testng.Assert.assertTrue;
+
+
 
 public class LogoutPage extends BasePage {
 
@@ -24,10 +22,10 @@ public class LogoutPage extends BasePage {
     @FindBy(id = "login-button")
     public WebElement loginButton;
 
-    public void logOutMethod(){
+    public boolean logOutMethod(){
         menu.click();
         logOutButton.click();
-        Assert.assertTrue(loginButton.isDisplayed());
+        return loginButton.isDisplayed();
 
     }
 

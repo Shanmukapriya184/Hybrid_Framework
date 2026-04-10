@@ -1,7 +1,6 @@
 package APITests;
 
-import APIPages.BaseAPI;
-import org.testng.ITest;
+import Base.BaseAPI;
 import org.testng.ITestContext;
 import org.testng.annotations.Test;
 

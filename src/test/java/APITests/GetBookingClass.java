@@ -1,6 +1,6 @@
 package APITests;
 
-import APIPages.BaseAPI;
+import Base.BaseAPI;
 import io.restassured.response.Response;
 import org.testng.Assert;
 import org.testng.ITestContext;

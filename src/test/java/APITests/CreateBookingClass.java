@@ -1,6 +1,6 @@
 package APITests;
 
-import APIPages.BaseAPI;
+import Base.BaseAPI;
 import POJO_Classes.Create_Booking.Booking;
 import POJO_Classes.Create_Booking.BookingDates;
 //import io.restassured.RestAssured;
@@ -10,8 +10,6 @@ import io.restassured.response.Response;
 import org.testng.Assert;
 import org.testng.ITestContext;
 import org.testng.annotations.Test;
-
-import java.awt.*;
 
 import static io.restassured.RestAssured.given;
 

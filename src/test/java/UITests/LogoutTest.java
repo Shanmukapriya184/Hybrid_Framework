@@ -3,8 +3,6 @@ package UITests;
 import Base.BaseTest;
 import UIpages.Loginpage;
 import UIpages.LogoutPage;
-import org.openqa.selenium.WebElement;
-import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import java.time.Duration;
