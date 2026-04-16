@@ -1,5 +1,8 @@
 package Base;
 
+import UIpages.Checkoutpage;
+import UIpages.Loginpage;
+import UIpages.cartPage;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.AfterMethod;
@@ -19,4 +22,6 @@ public class BaseTest {
     public void tearDown() {
         driver.quit();
     }
+
+
 }

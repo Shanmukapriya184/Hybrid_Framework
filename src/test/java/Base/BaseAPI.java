@@ -33,7 +33,7 @@ public class BaseAPI implements IRetryAnalyzer {
 
 
 
-    @AfterMethod
+
     @Override
     public boolean retry(ITestResult result) {
 

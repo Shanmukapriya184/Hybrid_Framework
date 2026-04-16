@@ -27,9 +27,9 @@ public class Loginpage extends BasePage{
     WebElement errorMsg;
 
 
-    public void login(String user, String pass) {
-        username.sendKeys(user);
-        password.sendKeys(pass);
+    public void login(String Username, String Password) {
+        username.sendKeys(Username);
+        password.sendKeys(Password);
         loginButton.click();
     }
 //achieved pom and also encapsulation here

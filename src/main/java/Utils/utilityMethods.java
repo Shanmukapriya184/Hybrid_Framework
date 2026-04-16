@@ -8,6 +8,7 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
+import java.util.List;
 
 public class utilityMethods extends BasePage {
 
@@ -16,6 +17,7 @@ public class utilityMethods extends BasePage {
         super(driver);
     }
 
+    ExcelUtils excelUtils = new ExcelUtils();
     @FindBy(xpath = "//h2[@data-test='complete-header']")
     WebElement orderConfirmationMsg;
 
@@ -32,7 +34,9 @@ public class utilityMethods extends BasePage {
 
     }
 
+    }
 
 
 
-}
+
+

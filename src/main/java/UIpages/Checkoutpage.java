@@ -6,6 +6,9 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 
+import java.util.ArrayList;
+import java.util.List;
+
 
 public class Checkoutpage extends BasePage {
     public Checkoutpage(WebDriver driver) {
@@ -48,8 +51,12 @@ public class Checkoutpage extends BasePage {
     @FindBy(xpath = "//h2[text()='Thank you for your order!']")
     WebElement thankYouMsg;
 
-    @FindBy(className = "app_logo")
-    public WebElement titleOfSwarLabs;
+   /* @FindBy(className = "app_logo")
+    public WebElement titleOfSwarLabs;*/
+
+    @FindBy(className = "cart_item")
+    WebElement cartItemCount;
+
 
     public void yourInformationInCheckOut(String firstName, String lastName, int postalCode) {
         firstNameInCheckOut.sendKeys(firstName);
@@ -57,9 +64,10 @@ public class Checkoutpage extends BasePage {
         zipOrPostalCode.sendKeys(String.valueOf(postalCode));
         continueButton.click();
     }
-
+    List<String> addedItems = new ArrayList<>();
     public void clickAddToCartByProductName(String productName) {
         String xpath = "//div[text()='" + productName + "']/ancestor::div[@class='inventory_item']//button[text()='Add to cart']";
+        addedItems.add(productName);
         driver.findElement(By.xpath(xpath)).click();
 
     }
@@ -87,6 +95,8 @@ public class Checkoutpage extends BasePage {
     public void orderConfirmationFunctionality(String orderAction) {
 
         if (orderAction.equalsIgnoreCase("finish")) {
+
+            utilityMethods.explicitWait(finishButton);
             finishButton.click();
             utilitymethods.verifyThankYouMsgDisplayed();
 

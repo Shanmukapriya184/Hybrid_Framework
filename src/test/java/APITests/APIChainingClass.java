@@ -1,5 +1,9 @@
 package APITests;
 
+import APITests.CreateBookingClass;
+import APITests.DeleteBookingClass;
+import APITests.GetBookingClass;
+import APITests.UpdateBookingClass;
 import Base.BaseAPI;
 import org.testng.ITestContext;
 import org.testng.annotations.Test;
