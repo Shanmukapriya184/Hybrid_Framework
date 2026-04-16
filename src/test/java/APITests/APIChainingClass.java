@@ -18,7 +18,7 @@ public class APIChainingClass extends BaseAPI {
     public void testApiChaining(ITestContext context){
         createBooking.createBookingMethod(context);
         getBooking.getBookingMethod(context);
-        //updateBooking.testUpdateBooking(context);
-        //deleteBooking.testDeleteBookingMethod(context);
+        updateBooking.testUpdateBooking(context);
+        deleteBooking.testDeleteBookingMethod(context);
     }
 }

@@ -72,9 +72,6 @@ public class checkOutTest extends BaseTest {
         checkoutPage.clickAddToCartByProductName("Sauce Labs Bike Light");
         checkoutPage.clickViewCart();
 
-    }
-}
-
-
+    }}
 
 
